@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KLVC | Khakani Ladies Vocational Center</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #faf9f4;
+      color: #26352b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #174b35;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #e8c979;
+    }
+
+    .demo {
+      background: #f3e6bd;
+      color: #493b17;
+      text-align: center;
+      padding: 9px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .hero {
+      min-height: 460px;
+      padding: 90px 8%;
+      background: linear-gradient(120deg, #174b35, #286b4c);
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 680px;
+    }
+
+    .hero h1 {
+      font-size: 46px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 28px;
+      color: #e6eee8;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #e8c979;
+      color: #26352b;
+      padding: 13px 24px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+      color: #174b35;
+      font-size: 32px;
+    }
+
+    .section-title p {
+      color: #68736b;
+      margin-top: 8px;
+    }
+
+    .about {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      font-size: 17px;
+    }
+
+    .programs {
+      background: #f0f1e9;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 27px;
+      border-radius: 10px;
+      border: 1px solid #e1e5dc;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+    }
+
+    .card .symbol {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: #174b35;
+      margin-bottom: 10px;
+    }
+
+    .why-list {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .why-list p {
+      background: white;
+      margin: 12px 0;
+      padding: 17px;
+      border-left: 4px solid #c7a54b;
+      border-radius: 5px;
+    }
+
+    .contact {
+      background: #174b35;
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .contact a {
+      color: #f1d78f;
+    }
+
+    footer {
+      background: #103625;
+      color: #dce8df;
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+    }
+
+    .note {
+      font-size: 13px;
+      color: #777;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      .hero {
+        padding: 65px 7%;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      section {
+        padding: 48px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="demo">
+    DEMO PREVIEW — This is an independent concept, not the official KLVC website.
+  </div>
+
+  <header>
+    <div class="logo">KLVC</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#programs">Programmes</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Learn Skills. Build Confidence. Shape Your Future.</h1>
+
+        <p>
+          A concept website for Khakani Ladies Vocational Center,
+          designed to present its work, programmes and contact
+          information in a clear and welcoming way.
+        </p>
+
+        <a href="#programs" class="btn">Explore Programmes</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-title">
+        <h2>About KLVC</h2>
+        <p>Introducing the institution</p>
+      </div>
+
+      <div class="about">
+        <p>
+          Khakani Ladies Vocational Center is presented here as a
+          vocational education website concept. This section can
+          explain the institution's background, objectives,
+          facilities and approach to skill development.
+        </p>
+
+        <p class="note">
+          The institution's official history and details must be
+          confirmed with its management before publication.
+        </p>
+      </div>
+    </section>
+
+    <section class="programs" id="programs">
+      <div class="section-title">
+        <h2>Programmes & Skills</h2>
+        <p>Example programme categories — not confirmed offerings</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <div class="symbol">💻</div>
+          <h3>Computer Skills</h3>
+          <p>
+            A sample section for computer education and digital
+            skills training.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="symbol">🧵</div>
+          <h3>Tailoring & Stitching</h3>
+          <p>
+            A sample section for tailoring, stitching and
+            practical craft training.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="symbol">🎨</div>
+          <h3>Creative Skills</h3>
+          <p>
+            A sample section for creative activities and
+            practical skill development.
+          </p>
+        </div>
+      </div>
+
+      <p class="note">
+        Replace these examples with the actual courses offered
+        by KLVC after confirmation.
+      </p>
+    </section>
+
+    <section id="why">
+      <div class="section-title">
+        <h2>Why Choose KLVC?</h2>
+        <p>A space to highlight the institution's strengths</p>
+      </div>
+
+      <div class="why-list">
+        <p>✓ Practical learning opportunities</p>
+        <p>✓ Skill development and confidence building</p>
+        <p>✓ A supportive learning environment</p>
+        <p>✓ Opportunities to develop useful abilities</p>
+      </div>
+
+      <p class="note">
+        These are suggested website points, not verified claims
+        about the institution.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Get in Touch</h2>
+      <p>For information, admissions and enquiries:</p>
+      <p>
+        Email:
+        <a href="mailto:khakanilvc@gmail.com">
+          khakanilvc@gmail.com
+        </a>
+      </p>
+      <p class="note" style="color:#e2e8df">
+        Please confirm that this email address is current and
+        monitored before using it on an official website.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>KLVC Website Concept | Demo Preview</p>
+    <p>Designed as an independent website proposal.</p>
+  </footer>
+
+</body>
+</html>
